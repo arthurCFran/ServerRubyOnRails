@@ -1,0 +1,93 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Ruby on Rails</title>
+  </head>
+  <body>
+    <h1>Ruby on Rails</h1>
+    <h2>Pontos Fortes e Filosofia</h2>
+    <ul>
+      <li>
+        Convenção sobre Configuração: Reduz a quantidade de decisões que os
+        desenvolvedores precisam tomar, promovendo padrões consistentes.
+      </li>
+      <li>
+        DRY (Don't Repeat Yourself): Incentiva a reutilização de código e a
+        redução de duplicações.
+      </li>
+      <li>
+        Foco na Produtividade do Desenvolvedor: Ferramentas integradas e uma
+        comunidade ativa ajudam a acelerar o desenvolvimento.
+      </li>
+      <li>
+        Arquitetura MVC (Model-View-Controller): Promove a separação de
+        preocupações, facilitando a manutenção e escalabilidade do código.
+      </li>
+      <li>
+        Gemas e Plugins: Uma vasta biblioteca de gemas permite adicionar
+        funcionalidades rapidamente ao projeto.
+      </li>
+    </ul>
+    <h3>Exemplo de Caso de Uso Ideal</h3>
+    <p>
+      Ruby on Rails é ideal para startups que desejam lançar produtos
+      rapidamente no mercado, graças à sua ênfase na produtividade e convenções
+      que aceleram o desenvolvimento.
+    </p>
+    <h2>Pré-Requisitos e Setup</h2>
+    <ul>
+      <li>
+        Instalar Ubuntu: Certifique-se de ter uma versão atualizada do Ubuntu
+        instalada.
+      </li>
+      <li>
+        Instalar Ruby: Certifique-se de ter a versão correta do Ruby instalada.
+      </li>
+      <li>
+        Instalar Rails: Use o comando `gem install rails` para instalar o
+        framework Rails.
+      </li>
+      <li>
+        Comandos para Instalação atravez do terminal do Ubuntu:
+        <pre><code># Instala dependências com apt
+                    sudo apt update
+                    sudo apt install build-essential rustc libssl-dev libyaml-dev zlib1g-dev libgmp-dev
+                    
+                    # Instala Mise versão manager
+                    curl https://mise.run | sh
+                    echo 'eval "$(~/.local/bin/mise activate bash)"' >> ~/.bashrc
+                    source ~/.bashrc
+                    
+                    # Instala Ruby globally com Mise
+                    mise use -g ruby@3
+
+                    # Instala Rails
+                    gem install rails
+            </code></pre>
+      </li>
+    </ul>
+    <h2>O Código do Servidor</h2>
+    <pre><code>
+      rails new meu_projeto 
+      cd meu_projeto
+      </code></pre>
+    <h3>Instruções para Rodar o Servidor</h3>
+    <ol>
+      <li>Inicie o servidor Rails com o comando: <code>rails s</code></li>
+      <li>
+        Acesse a aplicação no navegador através do endereço:
+        <code>http://localhost:3000</code>
+      </li>
+    </ol>
+    <h2>Conclusão</h2>
+    <p>
+      Tivemos uma pequena dificuldade para encontrarmos um video tutorial mais
+      simples, alguns ensinavam como criar um projeto completo com Banco de
+      dados, que não era nosso objetivo. Mas conseguimos encontrar um video que
+      explica os conceitos básicos do Ruby on Rails de forma clara e objetiva.
+      (<a href="https://www.youtube.com/watch?v=fmyvWz5TUWg">Link do vídeo</a>)
+    </p>
+  </body>
+</html>
